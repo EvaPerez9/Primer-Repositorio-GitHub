@@ -1,0 +1,9 @@
+cabeza
+piernas
+nariz 
+bigote
+pies
+brazos
+bigote
+manos
+hudsfh
